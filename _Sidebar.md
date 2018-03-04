@@ -1,0 +1,1 @@
+https://github.com/4rnoP/tutos-skript/wiki/Les-boucles-et-listes-de-variables-!
