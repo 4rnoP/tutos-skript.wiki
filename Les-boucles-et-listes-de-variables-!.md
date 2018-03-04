@@ -4,7 +4,7 @@
 Bonjour à tous, et bienvenue à ce cours. Nous allons aujourd'hui voir différentes fonctionnalités de Skript relativement méconnues.
 En effet, beaucoup de personnes connaissent plus ou moins bien les boucles et listes de valeurs, mais il y a beaucoup de subtilités dans ce domaine permettant d'accomplir des tâches complexes de façon très simple et élégante.
 
-Nous allons donc aborder différentes choses étroitement liées aujourd'hui:
+Nous allons donc aborder différentes choses étroitement liées:
 
 - Tout d'abord, nous allons rapidement voir qu'est ce qu'une liste de valeurs.
 
@@ -12,12 +12,14 @@ Nous allons donc aborder différentes choses étroitement liées aujourd'hui:
 
 - Par la suite, nous nous intéresseront aux listes de variables.
 
-- Enfin, nous transférerons nos acquis vus lors de ce cours dans le cas d'un exemple concret, une sauvegarde de structure tridimensionnelle.
+- Enfin, nous transférerons nos acquis vus lors de ce cours dans le cas d'un exemple concret, une sauvegarde d'inventaire.
 
 ## Les listes de valeurs
 
-Attention, ici, je ne parle pas encore de ce que l'on appelle communément des variables listes, que nous verrons par la suite, mais bien de simple listes de valeurs, quelqu'elle soit.
-On va commencer par le commencement: les listes de valeurs
+Attention, ici, je ne parle pas encore de ce que l'on appelle communément des variables listes, que nous verrons par la suite, mais bien de simple listes de valeurs, quel qu’elles soit.
+
+On va commencer par le commencement: **les listes de valeurs**
+
 Répondons donc à la question: qu'est ce que selon vous une liste de valeurs ?
 Une liste de valeurs est simplement un ensemble de valeurs, étant généralement du même type (`player`, `items`, `entities`).
 
