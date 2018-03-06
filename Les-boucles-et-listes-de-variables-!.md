@@ -43,8 +43,9 @@ Voici comment se présente une boucle `loop`:
 loop <liste de valeurs>:
 	<instructions>
 ```
-Cette forme est très basique. Dans la majorité des cas, on aura également besoin de pouvoir récupérer ce que l'on appelle communément la "valeur courante", c'est à dire la valeur de notre liste de valeurs que l'on va utiliser dans nos opérations.
+Cette forme est très basique. Dans la majorité des cas, on aura également besoin de pouvoir récupérer ce que l'on appelle communément la "valeur courante", c'est à dire la valeur "actuelle" de notre liste de valeurs auquel on effectue des opérations.
 La valeur courante peut être appelée avec `loop-value` ou bien `loop-<type de la valeur>`.
+Les instructions données vont donc être exécutées pour chaque valeur que contient notre liste, et la valeur qui sera "en cours d'exécution" pourra être récupérée par `loop-value`
 
 Histoire de contextualiser un peu la théorie, voici un exemple très simple:
 ```
@@ -52,7 +53,9 @@ loop all players:
 	send "Tu joues actuellement sur le cube épique ! Rejoins nous sur TeamSpeak à cette adresse: xxx !" to loop-player
 ```
 
+
 Dans ce code, on retrouve bien `loop all players:` avec `all players` comme liste de valeurs. Ensuite, dans nos instructions, nous utilisons `loop-player` comme valeur courante pour lui envoyer un message.
+
 
 Il y a quelques subtilités intéressantes à noter au niveau des boucles `loop`, déjà, les boucles de liste de valeurs s'effectuent les uns après les autres, et non de façon simultanée.
 De ce fait, si on utilise l'effet `wait` dans une boucle, il y aura un délai entre l'exécution du code pour chaque élément de la liste.
