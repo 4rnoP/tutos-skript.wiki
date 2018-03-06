@@ -86,7 +86,7 @@ Alors, comme vous avez l'avez entendu, je parle plutôt de liste de variables qu
 En effet, je trouve ce terme bien plus adapté que de dire "variables liste", car ce n'est pas une variable contenant une liste de valeurs, mais bien une liste de variables contenant chacune une valeur; chacune de ces variables étant rassemblées au même endroit.
 
 L'utilité de rassembler des variables est très grande, en voici la liste:
-* Supprimer toutes un liste de variables d'un coup
+* Supprimer toute un liste de variables d'un coup
 * Supprimer très simplement toutes les variables d'une liste qui ont une valeur précise
 * Pouvoir utiliser une liste de variables comme une liste de valeurs, et donc les utiliser dans des boucles `loop`
 * Utiliser des listes de variables pour former des tableaux de données.
